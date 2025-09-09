@@ -59,3 +59,4 @@ export default function App() {
     </>
   );
 }
+console.log("TMDB Token:", import.meta.env.VITE_TMDB_TOKEN);
